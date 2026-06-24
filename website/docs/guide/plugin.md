@@ -57,4 +57,22 @@ new Docute({
 
 For more information on how to develop a plugin, please check out [Plugin API](/plugin-api).
 
+## Local Search
+
+Docute includes a local search plugin that builds an in-browser index from your
+sidebar pages. It searches page titles, page content, and markdown headings, and
+heading results link to the matching anchor.
+
+```js
+new Docute({
+  plugins: [
+    Docute.localSearch()
+  ]
+})
+```
+
+The plugin uses `sourcePath`, `routes`, `fetchOptions`, and `sidebar` from your
+Docute config, so it works with both fetched markdown files and inline route
+content.
+
 Check out [https://github.com/egoist/docute-plugins](https://github.com/egoist/docute-plugins) for a list of Docute plugins by the maintainers and users.
